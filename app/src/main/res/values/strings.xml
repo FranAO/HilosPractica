@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">HilosPractica</string>
+    <string name="hilo_ejecutado">Hilo Ejecutado</string>
+
+</resources>
